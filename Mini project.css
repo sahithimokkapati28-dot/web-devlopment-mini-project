@@ -1,0 +1,121 @@
+
+/* Basic Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f4ed;
+}
+
+/* Header */
+header {
+    background-color: #563b2c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Welcome Banner */
+.banner {
+    background-color: #dfc6a8;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h2 {
+    font-size: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #563b2c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* Categories */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+.category {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category div {
+    background-color: #dfc6a8;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+/* Book Cards */
+.book-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.book {
+    background-color: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.book img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.book h3 {
+    color: #563b2c;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background-color: #563b2c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a47551;
+}
+
+/* About Section */
+.about {
+    background-color: #eadbc8;
+    padding: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #563b2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
